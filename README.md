@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **This repository is archived and no longer maintained.**
+>
+> hawkinR is published on [CRAN](https://CRAN.R-project.org/package=hawkinR). Install it with `install.packages("hawkinR")`.
+>
+> - **Documentation:** [https://connect.hawkindynamics.com/r](https://connect.hawkindynamics.com/r)
+> - **Bugs and support:** [techsupport@hawkindynamics.com](mailto:techsupport@hawkindynamics.com) or the [Hawkin support page](https://www.hawkindynamics.com/support)
+>
+> The code below reflects the last state of this repository and may be out of date.
+
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
